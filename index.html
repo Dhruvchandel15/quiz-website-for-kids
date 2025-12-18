@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Adventure Kids Academy — Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Adventure<span>Kids</span></a>
+
+      <nav class="main-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="quiz.html">Quizzes</a>
+        <a href="#subjectsSection">Subjects</a>
+        <a href="#activitiesSection">Activities</a>
+        <a href="#funGames">Games</a>
+        <a href="leaderboard.html">Leaderboard</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button id="themeToggle" class="btn small">🌙</button>
+        <div id="authArea">
+          <button id="openLogin" class="btn small">Login</button>
+          <button id="openRegister" class="btn small alt">Register</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-left">
+        <h1>Welcome to <span>Adventure Kids Academy</span></h1>
+        <p>Play. Learn. Grow. Explore quizzes and mini-games made for kids aged 5–10.</p>
+        <div class="hero-ctas">
+          <a class="btn large" href="quiz.html">Start Quiz</a>
+          <a class="btn ghost" href="#subjectsSection">Explore Subjects</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="mock-device">
+          <img src="https://picsum.photos/500/320?blur=2" alt="kids learning">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBJECTS -->
+  <section id="subjectsSection" class="quiz-card">
+    <h2>Learn by Subjects 📚</h2>
+    <div class="subject-grid">
+      <div class="subject-card math">
+        <img src="https://cdn-icons-png.flaticon.com/512/201/201564.png" alt="Math">
+        <h3>Math</h3>
+        <p>Sharpen number skills with fun puzzles.</p>
+        <button class="start-btn" onclick="location.href='quiz.html?subject=math'">Start Learning ➕</button>
+      </div>
+
+      <div class="subject-card reading">
+        <img src="https://cdn-icons-png.flaticon.com/512/2729/2729079.png" alt="Reading">
+        <h3>Reading</h3>
+        <p>Improve reading with short stories and exercises.</p>
+        <button class="start-btn" onclick="location.href='quiz.html?subject=reading'">Start Learning 📖</button>
+      </div>
+
+      <div class="subject-card science">
+        <img src="https://cdn-icons-png.flaticon.com/512/4144/4144303.png" alt="Science">
+        <h3>Science</h3>
+        <p>Explore nature and experiments with simple quizzes.</p>
+        <button class="start-btn" onclick="location.href='quiz.html?subject=science'">Start Learning 🔬</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Explore (REPLACED) -->
+  <section class="explore-section">
+    <h2>🚀 Explore More Fun Challenges!</h2>
+    <div class="activities-grid">
+
+      <div class="activity-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1048/1048946.png" alt="Daily Challenge">
+        <h3>Daily Challenge</h3>
+        <p>Take a fun quiz every day and win stars for your streak!</p>
+        <button class="activity-btn comingSoon">Start</button>
+      </div>
+
+      <div class="activity-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3774/3774278.png" alt="Practice Mode">
+        <h3>Practice Mode</h3>
+        <p>Choose your favorite subject and practice as much as you want.</p>
+        <button class="activity-btn comingSoon">Play</button>
+      </div>
+
+      <div class="activity-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/477/477406.png" alt="Brain Teaser">
+        <h3>Brain Teaser</h3>
+        <p>Test your mind with tricky puzzles and riddles made for kids!</p>
+        <button class="activity-btn comingSoon">Try</button>
+      </div>
+
+      <div class="activity-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Streak Tracker">
+        <h3>Streak Tracker</h3>
+        <p>Keep your learning streak alive by playing every day!</p>
+        <button class="activity-btn comingSoon">View</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FUN MINI GAMES (links are Coming Soon) -->
+  <section id="funGames" class="quiz-card">
+    <h2>🎮 Fun Mini Games</h2>
+    <p>Boost your learning with short interactive games.</p>
+    <div class="activity-grid">
+      <div class="activity-card">
+        <h3>🏝️ Treasure Hunt</h3>
+        <p>Solve riddles to find treasures.</p>
+        <button class="start-btn comingSoon">Play Now</button>
+      </div>
+      <div class="activity-card">
+        <h3>🔤 Spell Race</h3>
+        <p>Type spellings fast and correct.</p>
+        <button class="start-btn comingSoon">Start</button>
+      </div>
+      <div class="activity-card">
+        <h3>🔢 Number Challenge</h3>
+        <p>Quick math practice.</p>
+        <button class="start-btn comingSoon">Try It</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>Adventure Kids Academy</strong>
+        <div class="muted">Front-end demo for college project</div>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LOGIN / REGISTER MODAL -->
+  <div id="authModal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <button class="close-modal" id="closeAuth">✕</button>
+      <div id="authForms">
+        <div id="registerForm">
+          <h3>Create Account</h3>
+          <input id="regName" placeholder="Full name" />
+          <input id="regEmail" placeholder="Email" />
+          <input id="regPass" type="password" placeholder="Password" />
+          <p id="regError" class="error-msg"></p>
+          <button id="registerBtn" class="btn large">Register</button>
+          <p class="muted">Already have an account? <a id="showLogin" href="#">Login</a></p>
+        </div>
+
+        <div id="loginForm" style="display:none;">
+          <h3>Login</h3>
+          <input id="loginEmail" placeholder="Email" />
+          <input id="loginPass" type="password" placeholder="Password" />
+          <p id="loginError" class="error-msg"></p>
+          <button id="loginBtn" class="btn large">Login</button>
+          <p class="muted">New here? <a id="showRegister" href="#">Create account</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

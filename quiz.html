@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz — Adventure Kids</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Adventure<span>Kids</span></a>
+      <div id="userArea" class="user-area"></div>
+    </div>
+  </header>
+
+  <main class="wrap quiz-main">
+    <!-- Selection -->
+    <div id="selectionArea" class="selection-card">
+      <h2>Choose Your Adventure!</h2>
+
+      <div class="dropdown-group">
+        <label for="subjectSelect">Select Subject:</label>
+        <select id="subjectSelect">
+          <option value="math">Math</option>
+          <option value="reading">Reading</option>
+          <option value="science">Science</option>
+        </select>
+      </div>
+
+      <div class="dropdown-group">
+        <label for="levelSelect">Select Level:</label>
+        <select id="levelSelect">
+          <option value="easy">Easy 🟢</option>
+          <option value="medium">Medium 🟡</option>
+          <option value="hard">Hard 🔴</option>
+        </select>
+      </div>
+
+      <button id="startQuizBtn" class="start-btn">🚀 Start Quiz!</button>
+    </div>
+
+    <!-- Quiz Container -->
+    <div id="quizContainer" class="quiz-card" style="display:none;">
+      <div id="progressContainer">
+        <div id="progressBar"></div>
+      </div>
+
+      <div id="qArea">
+        <div id="questionText" class="question-text"></div>
+        <div id="options" class="options-grid"></div>
+      </div>
+
+      <div class="quiz-controls">
+        <button id="nextBtn" class="next-btn">Next</button>
+      </div>
+    </div>
+
+    <!-- Result -->
+    <div id="resultContainer" class="quiz-card" style="display:none;">
+      <h2>🎉 Quiz Completed!</h2>
+      <p id="resultText"></p>
+      <p id="percentText"></p>
+      <button id="retryBtn" class="start-btn">Play Again 🔁</button>
+      <button id="leaderboardBtn" class="next-btn">View Leaderboard 🏆</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>Adventure Kids Academy</strong>
+      </div>
+    </div>
+  </footer>
+
+  <script src="quiz.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
